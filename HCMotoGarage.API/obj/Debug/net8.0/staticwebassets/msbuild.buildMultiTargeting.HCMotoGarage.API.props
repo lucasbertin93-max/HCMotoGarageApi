@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\HCMotoGarage.API.props" />
+</Project>
